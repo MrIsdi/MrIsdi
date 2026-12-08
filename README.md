@@ -40,6 +40,6 @@ Saya adalah seorang **Software Engineer** yang berfokus membangun aplikasi web d
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=MrIsdi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrIsdi&layout=compact&langs_count=6&theme=tokyonight"/>
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrIsdi&theme=tokyonight" />
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MrIsdi&theme=tokyonight" />
 </p>
